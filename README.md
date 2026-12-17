@@ -29,7 +29,6 @@ cd petclinic-tolkachev
 
 # или через Gradle
 ./gradlew bootRun
-После запуска приложение доступно по адресу: http://localhost:8080
 Запуск модульных тестов
 ./mvnw test
 # или
